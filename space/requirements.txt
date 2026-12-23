@@ -1,0 +1,6 @@
+gradio
+transformers>=4.46
+peft
+accelerate
+sentencepiece
+torch
