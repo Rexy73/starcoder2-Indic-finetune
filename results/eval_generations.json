@@ -1,0 +1,110 @@
+[
+  {
+    "lang": "hindi",
+    "prompt": "दो संख्याओं का योग निकालने वाला Python फ़ंक्शन लिखो।",
+    "reply": "यह फ़ंक्शन दो संख्याओं को जोड़ता है और उनका योग रिटर्न करता है।\n\n```\ndef add_numbers(num1, num2):\n    return num1 + num2\n```",
+    "script_ratio": 1.0
+  },
+  {
+    "lang": "hindi",
+    "prompt": "बताएं कि कोड की निम्नलिखित लाइन क्या करती है।\n\na %= b",
+    "reply": "यह कोड दोनों संख्याओं के विभाजित मान को अपडेट करता है और उसका रिटर्न करता है।\n\n```\nThe code snippet is a statement that updates the value of a variable by subtracting the value of another variable from it. The result is stored in the same variable. For example, if a = 5 and b = 2, then a %= b will update the value of a to 1.\n```",
+    "script_ratio": 1.0
+  },
+  {
+    "lang": "hindi",
+    "prompt": "300px की चौड़ाई और 200px की ऊंचाई वाला टेक्स्ट एरिया बनाने के लिए CSS का उपयोग करें।",
+    "reply": "यह CSS कोड एक टेक्स्ट एरिया को स्टाइल करता है जिसमें उसकी चौड़ाई और ऊंचाई 300px और 200px हैं।\n\n```\n.text-element {\n  width: 300px;\n  height: 200px;\n}\n```",
+    "script_ratio": 0.85
+  },
+  {
+    "lang": "hindi",
+    "prompt": "क्लास एट्रीब्यूट शामिल करने के लिए आप निम्नलिखित HTML को कैसे संशोधित कर सकते हैं?\n\n<div id=\"message\">Hello World!</div>",
+    "reply": "यह कोड एक डिवाइन टैग को एक एट्रीब्यूट में बदलता है और उसे एक स्टाइल में प्रदर्शित करता है।\n\n```\n<div id=\"message\" class=\"text-center\">Hello World!</div>\n```",
+    "script_ratio": 1.0
+  },
+  {
+    "lang": "hindi",
+    "prompt": "Python में एक ऐसा फंक्शन लिखें जो वेब पेज अनुरोध सफल होने पर \"Retrieved successfully\" आउटपुट दे।",
+    "reply": "यह कोड requests लाइब्रेरी का उपयोग करके वेब पेज को रिटर्न करता है और उसका एक सफल होने पर एक स्ट्रिंग प्रिंट करता है।\n\n```\nimport requests\n\ndef retrieve_page(url):\n    response = requests.get(url)\n    if response.status_code == 200:\n        print(\"Retrieved successfully\")\n```",
+    "script_ratio": 0.88
+  },
+  {
+    "lang": "hindi",
+    "prompt": "एक ऐसी SQL क्वेरी बनाएं जो उन पंक्तियों को लौटाए जहाँ \"Field\" कॉलम का मान \"Value\" है।\n\nField = 'Name'\nValue = 'John'",
+    "reply": "यह SQL क्वेरी WHERE क्लॉज का उपयोग करके पंक्तियों को फ़िल्टर करती है जिनका मान 'John' है।\n\n```\nSELECT * FROM table_name WHERE Field = 'Value';\n```",
+    "script_ratio": 0.74
+  },
+  {
+    "lang": "kannada",
+    "prompt": "ಒಂದು ಪಟ್ಟಿಯಲ್ಲಿರುವ ಸಂಖ್ಯೆಗಳನ್ನು ಕ್ರಮವಾಗಿ ಜೋಡಿಸುವ Python ಫಂಕ್ಷನ್ ಬರೆಯಿರಿ.",
+    "reply": "ಈ ಕೋಡ್ ಪಟ್ಟಿಯಲ್ಲಿರುವ ಎಲ್ಲಾ ಸಂಖ್ಯೆಗಳನ್ನು ಹೊಸ ಪಟ್ಟಿಯಲ್ಲಿ ಸೇರಿಸಿ ಅವುಗಳನ್ನು ಕ್ರಮವಾಗಿ ಜೋಡಿಸುತ್ತದೆ.\n\n```\ndef sort_list(lst):\n    sorted_lst = []\n    for i in range(len(lst)):\n        min_val = min(lst)\n        lst.remove(min_val)\n        sorted_lst.append(min_val)\n    return sorted_lst\n```",
+    "script_ratio": 1.0
+  },
+  {
+    "lang": "kannada",
+    "prompt": "ಕೊಟ್ಟಿರುವ ರೇಂಜ್‌ನಲ್ಲಿರುವ ಎಲ್ಲಾ ಬೆಸ ಸಂಖ್ಯೆಗಳನ್ನು ಕೂಡಲು JavaScript ಕೋಡ್ ಬರೆಯಿರಿ.\n\nFrom 1 to 10,",
+    "reply": "ಈ ಕೋಡ್ ರೇಂಜ್‌ನಲ್ಲಿರುವ ಎಲ್ಲಾ ಸಂಖ್ಯೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಅವುಗಳನ್ನು ಒಂದೊಂದಾಗಿ ಪ್ರಿಂಟ್ ಮಾಡುತ್ತದೆ.\n\n```\nfor (let i = 1; i <= 10; i++) {\n    console.log(i);\n}\n```",
+    "script_ratio": 1.0
+  },
+  {
+    "lang": "kannada",
+    "prompt": "React ವೆಬ್ ಅಪ್ಲಿಕೇಶನ್‌ನಲ್ಲಿ, ನೀವು state ಅನ್ನು ಹೇಗೆ define ಮಾಡುತ್ತೀರಿ?",
+    "reply": "ಈ ಕೋಡ್ React ವೆಬ್ ಅಪ್ಲಿಕೇಶನ್‌ನಲ್ಲಿ state ಎಂದು ವಿವರಿಸುತ್ತದೆ. ಇದು ಒಂದು ಕಾಲಮ್‌ನಲ್ಲಿರುವ ಮೌಲ್ಯಗಳನ್ನು ಸಂಗ್ರಹಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ. ಇದು ಕಾಲಮ್‌ನಲ್ಲಿರುವ ಮೌಲ್ಯಗಳನ್ನು ಪ್ರತಿಯೊಂದು ಸಂಖ್ಯೆಯಾಗಿ ಸೇರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.\n\n```\nIn React, a component",
+    "script_ratio": 0.9
+  },
+  {
+    "lang": "kannada",
+    "prompt": "$100 ಕ್ಕಿಂತ ಹೆಚ್ಚು ಬೆಲೆ ಇರುವ 'Product' ಟೇಬಲ್‌ನ ಎಲ್ಲಾ ಉತ್ಪನ್ನಗಳ ಹೆಸರುಗಳನ್ನು ಪಡೆಯಲು SQL ಕ್ಯುರಿ ಬರೆಯಿರಿ.\n\nTable name: Product\nAttributes: id (integer), name (string), price (integer)",
+    "reply": "ಈ SQL ಕ್ಯುರಿ ಟೇಬಲ್‌ನಿಂದ ಮೌಲ್ಯವನ್ನು 100 ಕ್ಕಿಂತ ಹೆಚ್ಚು ಬೆಲೆ ಇರುವ ಉತ್ಪನ್ನಗಳ ಹೆಸರನ್ನು ಪಡೆಯುತ್ತದೆ.\n\n```\nSELECT name FROM Product WHERE price > 100;\n```",
+    "script_ratio": 0.94
+  },
+  {
+    "lang": "kannada",
+    "prompt": "ಡಾಕ್ಯುಮೆಂಟ್‌ನಲ್ಲಿರುವ ಎಲ್ಲಾ ಲಿಂಕ್‌ಗಳ ಕೆಳಗೆ ಅಂಡರ್‌ಲೈನ್ ಮಾಡಲು CSS ರೂಲ್ ಅನ್ನು ರಚಿಸಿ.",
+    "reply": "ಈ CSS ಕೋಡ್ ಡಾಕ್ಯುಮೆಂಟ್‌ನಲ್ಲಿರುವ ಪ್ರತಿಯೊಂದು ಲಿಂಕ್‌ನಲ್ಲಿರುವ ಅಂಡರ್‌ಲೈನ್ ಮಾಡಲು ಬಳಸಿ ಅದನ್ನು ಹೊಸ ರೂಲ್ ಅನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ.\n\n```\na {\n  text-decoration: none;\n  color: #000;\n  background-color: #fff;\n  padding: 5px;\n  border-radius: 5px;\n}\n```",
+    "script_ratio": 0.95
+  },
+  {
+    "lang": "kannada",
+    "prompt": "ಪೈಥಾನ್‌ನಲ್ಲಿ ಎರಡು ಸಂಖ್ಯೆಗಳ ಮಹತ್ವದ ಸಾಮಾನ್ಯ ಅಪವರ್ತ್ಯವನ್ನು (GCF) ಹುಡುಕಲು ಅಲ್ಗಾರಿದಮ್ ಅಭಿವೃದ್ಧಿಪಡಿಸಿ.",
+    "reply": "ಈ ಕೋಡ್ ಎರಡು ಸಂಖ್ಯೆಗಳ ಮೊತ್ತವನ್ನು ಲೆಕ್ಕಹಾಕಿ ಅವುಗಳ ಮಹತ್ವದ ಸಾಮಾನ್ಯ ಅಪವರ್ತ್ಯವನ್ನು ಹುಡುಕುತ್ತದೆ.\n\n```\ndef gcd(a, b):\n    if b == 0:\n        return a\n    else:\n        return gcd(b, a % b)\n```",
+    "script_ratio": 1.0
+  },
+  {
+    "lang": "tamil",
+    "prompt": "ஒரு சரத்தை (string) தலைகீழாக மாற்றும் Python செயல்பாட்டை எழுதுங்கள்.",
+    "reply": "இந்தச் செயல்பாடு சரத்தின் நீளத்தைக் கணக்கிட்டு, அதன் எண்ணிக்கையைக் கணக்கிட்டு, அதன் எண்ணிக்கையை அதன் நீளத்திற்குள் வரையறுக்கிறது.\n\n```\ndef reverse_string(s):\n    return s[::-1]\n```",
+    "script_ratio": 1.0
+  },
+  {
+    "lang": "tamil",
+    "prompt": "கொடுக்கப்பட்ட எண்ணின் வர்க்கத்தை (square) திரும்பப் பெற, இந்த function-ல் குறியீட்டைச் சேர்க்கவும்.\n\ndef square_number(number):\n1",
+    "reply": "இந்த function ஒரு எண்ணை வர்க்கத்தாக மாற்றி, அதை வழங்குகிறது.\n\n```\ndef square_number(number):\n    return number * number\n```",
+    "script_ratio": 0.77
+  },
+  {
+    "lang": "tamil",
+    "prompt": "கொடுக்கப்பட்ட எண் இரட்டைப்படை எண்ணா (even) அல்லது ஒற்றைப்படை எண்ணா (odd) என்பதைக் கண்டறியும் ஒரு பங்க்ஷனை எழுதவும்.\n\nnumber = 3",
+    "reply": "இந்தக் குறியீடு எண்ணை வகுத்து, அது இரட்டைப்படை எண்ணா என்பதைச் சரிபார்த்து, அதை ஒற்றைப்படை எண்ணா என்பதை உறுதி செய்கிறது.\n\n```\ndef even_or_odd(number):\n    if number % 2 == 0:\n        return \"Even\"\n    else:\n        return \"Odd\"\n```",
+    "script_ratio": 1.0
+  },
+  {
+    "lang": "tamil",
+    "prompt": "ஒரு எண்ணை உள்ளீடாகப் பெற்று, அது 0-ஐ விட அதிகமாக இருந்தால் 'positive' என்றும், குறைவாக இருந்தால் 'negative' என்றும் அச்சிடும் if-else குறியீட்டை எழுதுங்கள்.\n\n7",
+    "reply": "இந்தக் குறியீடு எண்ணை உள்ளீடாகப் பெற்று, அது 0-ஐ விட அதிகமாக இருந்தால் அதை 'positive' என்று அச்சிடுகிறது, இல்லையெனில் அதை 'negative' என்று அச்சிடுகிறது.\n\n```\nif num > 0:\n    print(\"Positive\")\nelse:\n    print(\"Negative\")\n```",
+    "script_ratio": 0.8
+  },
+  {
+    "lang": "tamil",
+    "prompt": "Python-இல் உள்ளமைக்கப்பட்ட (inbuilt) factorial function-ஐப் பயன்படுத்தாமல், factorial கண்டறியும் ஒரு நிரலை எழுதவும்.",
+    "reply": "இந்த நிரல் ஒரு எண்ணைச் செய்து, அதன் வரையில் உள்ள ஒவ்வொரு எண்ணையும் ஒரு லூப் மூலம் வகுத்து, அதன் வரையில் உள்ள எண்ணிக்கையைக் கணக்கிடுகிறது.\n\n```\ndef factorial(n):\n    if n == 0:\n        return 1\n    else:\n        return n * factorial(n-1)\n```",
+    "script_ratio": 1.0
+  },
+  {
+    "lang": "tamil",
+    "prompt": "இரண்டு மேட்ரிக்ஸ்களின் பெருக்கலைக் கணக்கிட ஒரு MATLAB ஃபங்ஷனை உருவாக்கவும்.",
+    "reply": "இந்த MATLAB ஃபங்ஷன் இரண்டு மேட்ரிக்ஸ்களை உள்ளீடாகப் பெற்று, அவற்றின் பெருக்கலைக் கணக்கிடுகிறது.\n\n```\nfunction [result] = max_of_two_numbers(num1, num2)\n    if (num1 > num2)\n        result = num1;\n    else\n        result = num2;\n    end\nend\n```",
+    "script_ratio": 0.89
+  }
+]
